@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Node dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Uploads and user-generated files
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Old backend backups
+backend/app/main_backup.py
+backend/app/main_documents_backup.py
+backend/app/main_before_document_delete.py
+backend/app/main_before_erp_reports.py
+backend/app/main_before_global_search.py
