@@ -1,4 +1,4 @@
-# SMART ERP AI — Enterprise Platform Starter (Option C)
+# SMART ERP AI — Enterprise Platform
 
 A modular enterprise ERP starter with a React interface, FastAPI API, PostgreSQL,
 JWT login, role-based authorization, AI copilot, forecasting baseline, document
